@@ -4,6 +4,8 @@ Welcome to the Car Price Prediction project! This repository contains a machine 
 In this model we used a dataset that contains a lot information about car (NISSAN) owners and their vehicles.</br>
 <h2>Distribution</h2>
 First thing we did was getting the gender DIstribution, means how many car do each gender buy.
+
+
 ![image](https://github.com/user-attachments/assets/70bfe2aa-4ac7-4170-977c-4a6d6bbfb544)
 <p align ="center">Fig1 :gender distribution</p>
 
