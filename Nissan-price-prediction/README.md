@@ -5,6 +5,8 @@ In this model we used a dataset that contains a lot information about car (NISSA
 
 First thing we did was getting the gender DIstribution, means how many car do each gender buy.
 ![image](https://github.com/user-attachments/assets/70bfe2aa-4ac7-4170-977c-4a6d6bbfb544)
+<p text-align ="center">Fig1 :gender distribution</p>
+
 
 
 Then we got the age distribution.
