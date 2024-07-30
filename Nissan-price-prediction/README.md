@@ -1,8 +1,8 @@
 # Nissan-prediction-price 
 <h3>Introduction</h3>
 Welcome to the Car Price Prediction project! This repository contains a machine learning model designed to predict the prices of used cars based on various features such as make, model, year, mileage, and more. The project leverages data analysis and machine learning techniques to provide accurate predictions, helping potential buyers and sellers make informed decisions.
-In this model we used a dataset that contains a lot information about car (NISSAN) owners and their vehicles.
-
+In this model we used a dataset that contains a lot information about car (NISSAN) owners and their vehicles.</br>
+<h2>Distribution</h2>
 First thing we did was getting the gender DIstribution, means how many car do each gender buy.
 ![image](https://github.com/user-attachments/assets/70bfe2aa-4ac7-4170-977c-4a6d6bbfb544)
 <p align ="center">Fig1 :gender distribution</p>
