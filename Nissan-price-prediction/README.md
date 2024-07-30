@@ -9,6 +9,8 @@ First thing we did was getting the gender DIstribution, means how many car do ea
 ![image](https://github.com/user-attachments/assets/70bfe2aa-4ac7-4170-977c-4a6d6bbfb544)
 <p align ="center">Fig1 :gender distribution</p>
 
+According to the bar charts of fig1, we can conclure that the man comes the first in buying Nissan cars, he buys over then the wooman
+
 
 
 Then we got the age distribution.
